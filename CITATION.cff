@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Se usar este código, cite-o como indicado abaixo."
 title: "Quando a anonimização não basta: código e resultados do modelo causal-probabilístico do risco de reidentificação em populações pequenas"
 type: software
-version: "1.1"
-doi: 10.5281/zenodo.24325706
-date-released: 2026-11-17
+version: "1.2"
+doi: 10.5281/zenodo.24536909
+date-released: 2026-11-25
 authors:
   - family-names: Barboza
     given-names: Paulo Ricardo
